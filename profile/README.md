@@ -176,7 +176,7 @@ As a user, I want the board to receive only validated scripts, so that a bad scr
 ## Architecture
 
 ### System Context
-![System Context diagram](images/c4-system-context.png)
+![System Context diagram](https://raw.githubusercontent.com/RemoteLedMatrix/diagrams/main/system_context_diagram.png)
 
 ### Containers
-![Container diagram](images/c4-container.png)
+![Container diagram](https://raw.githubusercontent.com/RemoteLedMatrix/diagrams/main/container_diagram.png)
